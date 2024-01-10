@@ -1,5 +1,3 @@
-# Services
-
 All the services are stored in the `services` directory. Each file in this directory is a service that profides some informations about the service, the authentication, the triggers and the actions. Here is an example of a service file:
 
 **_template.js**

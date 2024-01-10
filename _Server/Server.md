@@ -1,5 +1,3 @@
-# HarmonieWeb Server
-
 The server is the core of the HarmonieWeb project. It is the part that will be installed on the server of the association. It is composed of a REST API and it communicates with the web and mobile clients through HTTP requests.
 
 The server manages all user datas and the different services available on the platform by storing them in a database. It also manages the authentication of the users.

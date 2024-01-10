@@ -1,10 +1,8 @@
-# Service manager
-
 The service manager is a class that manages all the services. It loads the services then manages the authentication, the triggers and actions of the services.
 
 > **Note:** there is only one instance of the service manager in the whole server.
 
-> If you want to know more about the services, you can check the [[Services]] page.
+> If you want to know more about the services, you can check the [[ services | ServiceTemplate ]] page.
 
 ## Constructor
 
@@ -58,10 +56,10 @@ Here is an explanation of how it works:
     - For each automation:
         - Get the trigger of the automation.
         - Get the service's authentication of the trigger.
-        - Check if the trigger is triggered -> See the [[ check function | Services#check-function ]]
+        - Check if the trigger is triggered -> See the [[ check function | ServiceTemplate#check-function ]]
         - If the trigger is triggered:
             - Get the reaction of the automation.
             - Get the service's authentication of the reaction.
-            - Execute the reaction -> See the [[ execute function | Services#execute-function ]]
+            - Execute the reaction -> See the [[ execute function | ServiceTemplate#execute-function ]]
 
 This function is called every 10 seconds.
