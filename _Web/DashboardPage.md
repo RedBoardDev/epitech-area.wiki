@@ -4,6 +4,6 @@ Welcome to your automation command center – the HarmonieWeb Dashboard! Here, y
 
 ***
 
-![Area Logo](../public/Dashboard.png)
+[[ /images/Dashboard.png | Dashboard ]]
 
 Now that you've familiarized yourself with the Dashboard, let's take a look at the next page, which is [[AutomationsPage]]. 🤖

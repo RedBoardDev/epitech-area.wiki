@@ -1,4 +1,4 @@
-![Area Logo](./public/logo.png)
+[[ /images/logo.png | Area Logo ]]
 
 # HarmonieWeb Documentation
 
