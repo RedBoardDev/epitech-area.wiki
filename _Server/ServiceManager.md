@@ -58,10 +58,10 @@ Here is an explanation of how it works:
     - For each automation:
         - Get the trigger of the automation.
         - Get the service's authentication of the trigger.
-        - Check if the trigger is triggered -> See the [check function](./Services.md#check-function).
+        - Check if the trigger is triggered -> See the [[ check function | Services#check-function ]]
         - If the trigger is triggered:
             - Get the reaction of the automation.
             - Get the service's authentication of the reaction.
-            - Execute the reaction -> See the [execute function](./Services.md#execute-function).
+            - Execute the reaction -> See the [[ execute function | Services#execute-function ]]
 
 This function is called every 10 seconds.
