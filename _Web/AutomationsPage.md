@@ -6,7 +6,7 @@ But that's not all – this page is a control hub. Modify, start, stop, and even
 
 ***
 
-[[ /images/automationsList.png | automations list ]]
+[[ /images/automationList.png | automations list ]]
 
 
 ### 1. Click on play
