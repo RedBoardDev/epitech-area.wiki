@@ -28,7 +28,7 @@ Feel free to return to the previous page at any time by clicking the "Go back se
 
 Navigate effortlessly through HarmonieWeb with the convenience of the "Home" button. Anytime you wish to return to the main menu and explore additional features, simply click on the "Home" button. It's your gateway to seamless navigation and a centralized hub for all your automation endeavors. 🏠🚀
 
-Now that you've familiarized yourself with all the services available, take the next step by heading to the [[DashboardPage]]. Here, you can delve into the intricacies of your automations. 🚀
+Now that you've familiarized yourself with all the services available, take the next step by heading to the dashboard page [[DashboardPage]]. Here, you can delve into the intricacies of your automations. 🚀
 
 ***
 

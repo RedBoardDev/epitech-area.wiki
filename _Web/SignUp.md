@@ -31,7 +31,7 @@ If you already have an account, follow these steps to log in:
 
 ***
 
-Now that you're logged in, you can access the [[ services | ServicesList ]] page to find out about the various services we offer.
+Now that you're logged in, you can access the services page[[ServicesList]] to find out about the various services we offer.
 
 ***
 
