@@ -12,7 +12,7 @@ The server provides different services to the clients. Here is a list of the ser
 
 - [[Discord]]
 - [[Github]]
-- [Microsoft calendar](Microsoft-calendar.md)
+- [[ Microsoft calendar | Microsoft-calendar ]]
 - [[Notion]]
 - [[Twitch]]
 - [[Youtube]]

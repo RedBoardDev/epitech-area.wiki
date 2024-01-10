@@ -1,5 +1,7 @@
 ![Area Logo](./logo.png)
 
+# HarmonieWeb Documentation
+
 - [[Home]]
 - [[Server]]
   - [[ServiceManager]]
