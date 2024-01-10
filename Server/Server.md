@@ -16,6 +16,7 @@ The server provides different services to the clients. Here is a list of the ser
 - [[Notion]]
 - [[Twitch]]
 - [[Youtube]]
+- [[Spotify]]
 
 This server manages everything related to the services. It tells the clients what are the services that are available and what are all the informations about them. It also manages the user's authentication with each service and stores the credentials and tokens. Finally, it manages the triggers and actions of the services by checking every 10 seconds if a trigger is triggered and by executing the actions when a trigger is triggered. You can find an explnation of the service manager in the [[ServiceManager]] page.
 
