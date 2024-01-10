@@ -4,8 +4,7 @@
 - [[Server]]
   - [[ServiceManager]]
   - [[Services]]
-- [[ClientWeb]]
-  - [[Client]]
+- [[Client]]
   - [[SignUp]]
-  - [[Services]]
+  - [[ServicesPage]]
 - Mobile
