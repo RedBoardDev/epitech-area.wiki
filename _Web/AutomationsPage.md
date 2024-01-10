@@ -6,7 +6,7 @@ But that's not all – this page is a control hub. Modify, start, stop, and even
 
 ***
 
-[[ /images/Dashboard.png | automationsList ]]
+[[ /images/automationsList.png | automations list ]]
 
 
 ### 1. Click on play
@@ -26,7 +26,7 @@ By clicking on the "Favorites" button on the Automations page, you mark the auto
 Click on the "Edit" button, which lets you modify and improve the details of your chosen automations.
 With the "Edit" feature, you can polish the very essence of your automation, adjusting its name and fine-tuning various parameters as shown in the image below. 🖋️🤖
 
-### 6. Click on Modify the automation informations…
+### 6. Click on save to save the newest informations
 ![Step 6 screenshot](https://images.tango.us/workflows/1cad0ed0-cd00-4e73-881c-c71c8cb53f60/steps/6070c73c-924f-4a16-8a52-cca0ff7c3ec7/dd7d1aa7-5f07-47a0-aca9-014625ca7e54.png?crop=focalpoint&fit=crop&fp-x=0.5003&fp-y=0.5005&fp-z=1.3128&w=1200&border=2%2CF4F2F7&border-radius=8%2C8%2C8%2C8&border-radius-inner=8%2C8%2C8%2C8&blend-align=bottom&blend-mode=normal&blend-x=0&blend-w=1200&blend64=aHR0cHM6Ly9pbWFnZXMudGFuZ28udXMvc3RhdGljL21hZGUtd2l0aC10YW5nby13YXRlcm1hcmstdjIucG5n&mark-x=328&mark-y=118&m64=aHR0cHM6Ly9pbWFnZXMudGFuZ28udXMvc3RhdGljL2JsYW5rLnBuZz9tYXNrPWNvcm5lcnMmYm9yZGVyPTQlMkNGRjc0NDImdz01NDMmaD01MjEmZml0PWNyb3AmY29ybmVyLXJhZGl1cz0xMA%3D%3D)
 
 ### 8. Click on delete
