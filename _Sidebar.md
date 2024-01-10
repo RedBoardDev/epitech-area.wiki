@@ -1,4 +1,4 @@
-![Area Logo](./logo.png)
+![Area Logo](./public/logo.png)
 
 - [[Home]]
 - [[Server]]
