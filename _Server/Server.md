@@ -63,4 +63,4 @@ There are two Dockerfiles available: one for the database and one for the server
 
 The API documentation is available when the server is running at the `/docs` endpoint.
 
-You can access it now at [here](https://area.mazettt.fr/api/docs)
+You can access it now here: https://area.mazettt.fr/api/docs
